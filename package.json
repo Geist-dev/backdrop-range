@@ -1,0 +1,1 @@
+{"name":"@geist-dev/backdrop-range","version":"1.0.0","private":false,"description":"Multi-shot photographic backdrop feasibility planner","main":"engine.js","files":["engine.js","index.html","style.css","app.js","icon.svg","docs/article.md"],"engines":{"node":">=20"},"scripts":{"test":"node --test tests/engine.test.cjs"},"license":"MIT"}
